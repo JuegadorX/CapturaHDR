@@ -38,3 +38,7 @@ El ejecutable no está firmado, así que Windows puede avisar al abrirlo por pri
 ## Compilar
 
 Ejecuta `codigo\compilar.bat`. Usa el compilador de C# que ya trae Windows, sin instalar nada. Cierra antes el programa si está abierto.
+
+## Licencia
+
+[MIT](LICENSE) © 2026 Jx
